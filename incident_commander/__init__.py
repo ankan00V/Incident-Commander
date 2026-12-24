@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Public package exports for the Incident Commander environment."""
 
 from .client import IncidentCommanderEnv, IncidentEnv

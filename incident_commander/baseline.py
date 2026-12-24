@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Reproducible baseline runner for the Incident Commander environment."""
 
 from __future__ import annotations

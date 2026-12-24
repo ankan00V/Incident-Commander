@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Typed models for the Incident Commander OpenEnv environment."""
 
 from __future__ import annotations

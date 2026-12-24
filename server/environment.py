@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Server-side environment for Incident Commander tasks."""
 
 from __future__ import annotations

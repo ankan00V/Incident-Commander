@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Deterministic production incident scenarios for Incident Commander."""
 
 from __future__ import annotations

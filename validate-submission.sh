@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #
 # validate-submission.sh - OpenEnv Submission Validator
 #

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Run a compact benchmark matrix for heuristic vs multiple LLM policies."""
 
 from __future__ import annotations
